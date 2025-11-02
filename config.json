@@ -1,0 +1,14 @@
+{
+  "video_path": "videos/iotconnect_wall.mp4",
+  "player": "vlc",
+  "player_args": [
+    "--fullscreen",
+    "--no-video-title-show",
+    "--quiet",
+    "--play-and-exit"
+  ],
+  "sync_mode": "next_minute",
+  "min_lead_seconds": 5,
+  "absolute_start_utc": "2025-10-27T17:30:00Z",
+  "loop": false
+}

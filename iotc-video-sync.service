@@ -1,0 +1,14 @@
+[Unit]
+Description=IoTConnect Touch-to-Start Video Sync (system-wide)
+After=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=%h/pi-video-sync-demo
+Environment=DISPLAY=:0
+ExecStart=%h/pi-video-sync-demo/run.sh
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
